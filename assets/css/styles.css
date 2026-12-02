@@ -42,7 +42,7 @@
   --radius-md: 14px;
   --radius-lg: 20px;
 
-  --navbar-height: 76px;
+  --navbar-height: 86px;
   --transition-base: all 0.28s cubic-bezier(0.25, 0.8, 0.25, 1);
 }
 
@@ -191,14 +191,14 @@ section {
 /* ---------- Navbar Fijo Corporativo ---------- */
 .navbar-corporate {
   min-height: var(--navbar-height);
-  background-color: rgba(11, 37, 69, 0.96);
+  background-color: rgba(20, 60, 100, 0.82);
   backdrop-filter: blur(10px);
   border-bottom: 1px solid rgba(255, 255, 255, 0.1);
   transition: var(--transition-base);
 }
 
 .navbar-corporate.scrolled {
-  background-color: var(--color-navy-dark);
+  background-color: rgba(20, 60, 100, 0.95);
   box-shadow: 0 8px 26px rgba(7, 25, 48, 0.25);
 }
 
@@ -212,6 +212,14 @@ section {
 
 .brand-lockup:hover {
   color: var(--color-white);
+}
+
+/* Logo imagen en navbar */
+.navbar-logo {
+  height: 76px;
+  width: auto;
+  object-fit: contain;
+  filter: drop-shadow(0 2px 8px rgba(0, 0, 0, 0.5)) brightness(1.35);
 }
 
 .brand-name {
@@ -283,9 +291,9 @@ section {
 /* ---------- Hero Section (Portada B2B) ---------- */
 .hero-section {
   background:
-    radial-gradient(circle at 85% 20%, rgba(15, 81, 50, 0.55) 0%, transparent 48%),
-    radial-gradient(circle at 12% 85%, rgba(245, 158, 11, 0.14) 0%, transparent 42%),
-    linear-gradient(135deg, #071930 0%, #0B2545 55%, #0F5132 100%);
+    radial-gradient(circle at 80% 15%, rgba(0, 188, 212, 0.18) 0%, transparent 45%),
+    radial-gradient(circle at 10% 90%, rgba(15, 81, 50, 0.45) 0%, transparent 50%),
+    linear-gradient(145deg, #0d1f12 0%, #1a2e1a 35%, #162530 70%, #0f1c2e 100%);
   color: var(--color-white);
   padding: 74px 0 64px;
   overflow: hidden;
