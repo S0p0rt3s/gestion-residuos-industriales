@@ -193,14 +193,25 @@ section {
   min-height: var(--navbar-height);
   background-color: #ffffff;
   backdrop-filter: none;
-  border-bottom: 2px solid #e8f5e9;
-  box-shadow: 0 2px 16px rgba(0,0,0,0.10);
-  transition: var(--transition-base);
+  border-bottom: 3px solid #0F5132;
+  box-shadow: 0 2px 16px rgba(0,0,0,0.12);
+  transition: background-color 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
 }
 
 .navbar-corporate.scrolled {
-  background-color: #ffffff;
-  box-shadow: 0 4px 20px rgba(0,0,0,0.13);
+  background-color: #0d1f12;
+  border-bottom-color: #1a4a2a;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.30);
+}
+
+.navbar-corporate.scrolled .nav-link {
+  color: rgba(255, 255, 255, 0.90) !important;
+}
+
+.navbar-corporate.scrolled .nav-link:hover,
+.navbar-corporate.scrolled .nav-link.active {
+  color: #00bcd4 !important;
+  background-color: rgba(255, 255, 255, 0.07) !important;
 }
 
 .brand-lockup {
