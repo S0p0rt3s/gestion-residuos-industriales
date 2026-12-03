@@ -191,17 +191,17 @@ section {
 /* ---------- Navbar Fijo Corporativo ---------- */
 .navbar-corporate {
   min-height: var(--navbar-height);
-  background-color: #ffffff;
+  background-color: #111c11;
   backdrop-filter: none;
-  border-bottom: 3px solid #0F5132;
-  box-shadow: 0 2px 16px rgba(0,0,0,0.12);
+  border-bottom: 3px solid #1a4a2a;
+  box-shadow: 0 2px 16px rgba(0,0,0,0.25);
   transition: background-color 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
 }
 
 .navbar-corporate.scrolled {
-  background-color: #0d1f12;
+  background-color: #0a140a;
   border-bottom-color: #1a4a2a;
-  box-shadow: 0 4px 24px rgba(0,0,0,0.30);
+  box-shadow: 0 4px 24px rgba(0,0,0,0.40);
 }
 
 .navbar-corporate.scrolled .nav-link {
@@ -231,9 +231,6 @@ section {
   height: 76px;
   width: auto;
   object-fit: contain;
-  background: #0d1f12;
-  border-radius: 10px;
-  padding: 5px 12px;
 }
 
 .brand-name {
@@ -253,7 +250,7 @@ section {
 }
 
 .navbar-corporate .nav-link {
-  color: #1a2e1a;
+  color: rgba(255, 255, 255, 0.88);
   font-weight: 600;
   font-size: 0.94rem;
   padding: 0.55rem 0.9rem;
@@ -263,8 +260,8 @@ section {
 
 .navbar-corporate .nav-link:hover,
 .navbar-corporate .nav-link.active {
-  color: #0F5132;
-  background-color: rgba(15, 81, 50, 0.08);
+  color: #00bcd4;
+  background-color: rgba(255, 255, 255, 0.07);
 }
 
 .navbar-corporate .dropdown-menu {
