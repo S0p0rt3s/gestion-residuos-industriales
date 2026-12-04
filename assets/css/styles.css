@@ -191,16 +191,17 @@ section {
 /* ---------- Navbar Fijo Corporativo ---------- */
 .navbar-corporate {
   min-height: var(--navbar-height);
-  background-color: rgba(10, 20, 10, 0.88);
-  backdrop-filter: blur(10px);
-  border-bottom: 2px solid rgba(0, 188, 212, 0.25);
-  box-shadow: 0 2px 16px rgba(0,0,0,0.25);
-  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+  background: linear-gradient(90deg, rgba(11, 26, 19, 0.94) 0%, rgba(11, 37, 69, 0.94) 100%);
+  backdrop-filter: blur(12px);
+  border-bottom: 2px solid rgba(0, 188, 212, 0.38);
+  box-shadow: 0 6px 22px rgba(7, 25, 48, 0.28);
+  transition: background 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
 }
 
 .navbar-corporate.scrolled {
-  background-color: rgba(10, 20, 10, 0.97);
-  box-shadow: 0 4px 24px rgba(0,0,0,0.40);
+  background: linear-gradient(90deg, rgba(9, 23, 17, 0.98) 0%, rgba(7, 25, 48, 0.98) 100%);
+  border-bottom-color: rgba(0, 188, 212, 0.58);
+  box-shadow: 0 10px 28px rgba(7, 25, 48, 0.42);
 }
 
 .navbar-corporate.scrolled .nav-link {
@@ -208,9 +209,11 @@ section {
 }
 
 .navbar-corporate.scrolled .nav-link:hover,
+.navbar-corporate.scrolled .nav-link:focus,
+.navbar-corporate.scrolled .nav-link.show,
 .navbar-corporate.scrolled .nav-link.active {
   color: #00bcd4 !important;
-  background-color: rgba(255, 255, 255, 0.07) !important;
+  background-color: rgba(255, 255, 255, 0.08) !important;
 }
 
 .brand-lockup {
@@ -231,9 +234,10 @@ section {
 
 /* Logo imagen en navbar */
 .navbar-logo {
-  height: 76px;
+  height: 72px;
   width: auto;
   object-fit: contain;
+  display: block;
 }
 
 .brand-name {
@@ -253,7 +257,7 @@ section {
 }
 
 .navbar-corporate .nav-link {
-  color: rgba(255, 255, 255, 0.88);
+  color: rgba(255, 255, 255, 0.90);
   font-weight: 600;
   font-size: 0.94rem;
   padding: 0.55rem 0.9rem;
@@ -262,9 +266,11 @@ section {
 }
 
 .navbar-corporate .nav-link:hover,
+.navbar-corporate .nav-link:focus,
+.navbar-corporate .nav-link.show,
 .navbar-corporate .nav-link.active {
   color: #00bcd4;
-  background-color: rgba(255, 255, 255, 0.07);
+  background-color: rgba(255, 255, 255, 0.08);
 }
 
 .navbar-corporate .dropdown-menu {
@@ -581,9 +587,24 @@ section {
 }
 
 .flip-card-front {
-  background: var(--color-white);
+  background-color: var(--color-white);
+  background-image:
+    linear-gradient(145deg, rgba(255, 255, 255, 0.90) 20%, rgba(255, 255, 255, 0.74) 68%, rgba(244, 246, 249, 0.60) 100%),
+    var(--card-bg, none);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
   border: 1px solid var(--color-steel-border);
 }
+
+.card-bg-aceites { --card-bg: url('../img/card-aceites.jpg'); }
+.card-bg-solventes { --card-bg: url('../img/card-solventes.jpg'); }
+.card-bg-hospitalarios { --card-bg: url('../img/card-hospitalarios.jpg'); }
+.card-bg-chatarra { --card-bg: url('../img/card-chatarra.jpg'); }
+.card-bg-plasticos { --card-bg: url('../img/card-plasticos.jpg'); }
+.card-bg-raee { --card-bg: url('../img/card-raee.jpg'); }
+.card-bg-efluentes { --card-bg: url('../img/card-efluentes.jpg'); }
+.card-bg-rcd { --card-bg: url('../img/card-rcd.jpg'); }
 
 .flip-card-front--respel {
   border-top: 4px solid var(--color-amber);
@@ -661,7 +682,8 @@ section {
   padding: 0;
   margin: 12px 0 0;
   font-size: 0.9rem;
-  color: var(--color-text-muted);
+  font-weight: 500;
+  color: #334155;
 }
 
 .waste-list-compact li {
@@ -688,7 +710,7 @@ section {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  border-top: 1px dashed var(--color-steel-border);
+  border-top: 1px dashed rgba(11, 37, 69, 0.22);
   padding-top: 12px;
 }
 
@@ -1100,6 +1122,10 @@ section {
 @media (max-width: 767.98px) {
   :root {
     --navbar-height: 68px;
+  }
+
+  .navbar-logo {
+    height: 52px;
   }
 
   .hero-section {
