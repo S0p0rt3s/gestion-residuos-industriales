@@ -222,14 +222,10 @@ section {
   gap: 11px;
   color: var(--color-white);
   text-decoration: none;
-  background: #f5f5f5;
-  border-radius: 10px;
-  padding: 4px 14px 4px 4px;
 }
 
 .brand-lockup:hover {
   color: var(--color-white);
-  background: #ebebeb;
 }
 
 /* Logo imagen en navbar */
