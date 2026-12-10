@@ -513,3 +513,16 @@ function setCurrentYear() {
     el.textContent = year;
   });
 }
+
+// Slider automático de fondo en Hero Section
+document.addEventListener('DOMContentLoaded', () => {
+  const slides = document.querySelectorAll('.hero-bg-slide');
+  if (slides.length <= 1) return;
+
+  let currentSlide = 0;
+  setInterval(() => {
+    slides[currentSlide].classList.remove('active');
+    currentSlide = (currentSlide + 1) % slides.length;
+    slides[currentSlide].classList.add('active');
+  }, 5000);
+});
