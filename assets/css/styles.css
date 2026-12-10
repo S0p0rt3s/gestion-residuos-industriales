@@ -975,6 +975,9 @@ section {
 
 /* ---------- Galería de Trabajos en Campo ---------- */
 .gallery-card {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
   border-radius: var(--radius-sm);
   overflow: hidden;
   position: relative;
@@ -1002,8 +1005,12 @@ section {
 }
 
 .gallery-caption {
-  padding: 10px 14px;
+  flex: 1;
+  display: flex;
+  align-items: center;
+  padding: 12px 14px;
   font-size: 0.82rem;
+  line-height: 1.35;
   color: rgba(255,255,255,0.78);
   font-weight: 500;
   background: rgba(0,0,0,0.3);
