@@ -1171,6 +1171,24 @@ section {
     padding: 48px 0 46px;
   }
 
+  .hero-bg-slider {
+    width: 100%;
+    height: 100%;
+  }
+
+  .hero-bg-slide {
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center center;
+    background-attachment: scroll;
+    transform: none;
+  }
+
+  .hero-bg-slide.active {
+    transform: none;
+  }
+
   .hero-actions {
     flex-direction: column;
   }
