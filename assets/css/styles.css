@@ -304,6 +304,10 @@ section {
   box-shadow: 0 0 0 0.2rem rgba(245, 158, 11, 0.35);
 }
 
+.navbar-toggler[aria-expanded="true"] .fa-bars::before {
+  content: "\f00d";
+}
+
 /* ---------- Hero Section (Portada B2B) ---------- */
 .hero-section {
   position: relative;
@@ -762,8 +766,9 @@ section {
 
 /* ---------- Derivados y Subproductos (Economía Circular) ---------- */
 .circular-card {
-  background: var(--color-white);
+  background: var(--color-steel);
   border: 1px solid var(--color-steel-border);
+  border-top: 3px solid var(--color-navy);
   border-radius: var(--radius-md);
   padding: 24px;
   height: 100%;
@@ -777,10 +782,13 @@ section {
   transform: translateY(-4px);
   box-shadow: var(--shadow-md);
   border-color: var(--color-emerald);
+  border-top-color: var(--color-emerald);
 }
 
 .circular-flow-box {
-  background: var(--color-steel);
+  background: var(--color-white);
+  border: 1px solid var(--color-steel-border);
+  border-left: 3px solid var(--color-amber);
   border-radius: var(--radius-sm);
   padding: 12px 14px;
   margin: 14px 0;
